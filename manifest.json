@@ -1,8 +1,8 @@
 {
   "name": "CORTES",
   "short_name": "CORTES",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/cortes-de-primeira/index.html",
+  "scope": "/cortes-de-primeira/",
   "display": "standalone",
   "background_color": "#101722",
   "theme_color": "#101722",
@@ -14,5 +14,5 @@
       "purpose": "any"
     }
   ],
-  "id": "./"
+  "id": "/cortes-de-primeira/"
 }
